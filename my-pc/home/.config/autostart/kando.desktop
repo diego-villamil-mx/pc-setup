@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=Kando
+Exec=flatpak run menu.kando.Kando

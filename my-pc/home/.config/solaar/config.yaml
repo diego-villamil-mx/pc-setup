@@ -1,0 +1,99 @@
+- 1.1.19-1
+- _NAME: M720 Triathlon
+  _absent: [hi-res-scroll, lowres-scroll-mode, scroll-ratchet, scroll-ratchet-torque, smart-shift, thumb-scroll-invert, thumb-scroll-mode, onboard_profiles,
+    report_rate, report_rate_extended, dpi, dpi_extended, speed-change, backlight, backlight_level, backlight_duration_hands_out, backlight_duration_hands_in,
+    backlight_duration_powered, backlight-timed, led_control, led_zone_, rgb_control, rgb_zone_, brightness_control, per-key-lighting, fn-swap, disable-keyboard-keys,
+    force-sensing, crown-smooth, divert-crown, divert-gkeys, m-key-leds, mr-key-led, multiplatform, gesture2-gestures, gesture2-divert, gesture2-params,
+    haptic-level, haptic-play, sidetone, equalizer, adc_power_management]
+  _battery: 4096
+  _modelId: B015405E0000
+  _sensitive: {hires-scroll-mode: false, hires-smooth-invert: ignore, hires-smooth-resolution: false, pointer_speed: false}
+  _serial: 8F0CB25F
+  _unitId: D81A8D6B
+  _wpid: 405E
+  change-host: null
+  divert-keys: {82: 0, 83: 0, 86: 0, 91: 0, 93: 0, 208: 1}
+  hires-scroll-mode: false
+  hires-smooth-invert: false
+  hires-smooth-resolution: true
+  persistent-remappable-keys: null
+  pointer_speed: 256
+  reprogrammable-keys: {80: 80, 81: 81, 82: 82, 83: 83, 86: 86, 91: 91, 93: 93, 208: 208}
+- _NAME: Wireless Keyboard ERGO K860
+  _absent: [hi-res-scroll, lowres-scroll-mode, hires-smooth-invert, hires-smooth-resolution, hires-scroll-mode, scroll-ratchet, scroll-ratchet-torque, smart-shift,
+    thumb-scroll-invert, thumb-scroll-mode, onboard_profiles, report_rate, report_rate_extended, pointer_speed, dpi, dpi_extended, speed-change, backlight,
+    backlight_level, backlight_duration_hands_out, backlight_duration_hands_in, backlight_duration_powered, backlight-timed, led_control, led_zone_, rgb_control,
+    rgb_zone_, brightness_control, per-key-lighting, reprogrammable-keys, persistent-remappable-keys, force-sensing, crown-smooth, divert-crown, divert-gkeys,
+    m-key-leds, mr-key-led, gesture2-gestures, gesture2-divert, gesture2-params, haptic-level, haptic-play, sidetone, equalizer, adc_power_management]
+  _battery: 4096
+  _modelId: B35940880000
+  _sensitive: {disable-keyboard-keys: false, divert-keys: true, hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore,
+    multiplatform: false}
+  _serial: E62EB2BE
+  _unitId: E62EB2BE
+  _wpid: '4088'
+  change-host: null
+  disable-keyboard-keys: {1: false, 2: false, 4: false, 8: false, 16: false}
+  divert-keys: {10: 0, 110: 0, 111: 0, 191: 0, 199: 0, 200: 0, 209: 0, 210: 0, 211: 0, 212: 0, 224: 1, 228: 0, 229: 0, 230: 0, 231: 0, 232: 0, 233: 0, 234: 0,
+    235: 0, 236: 0, 256: 1, 257: 0}
+  fn-swap: true
+  multiplatform: 0
+- _NAME: MX Keys Mini
+  _modelId: B36900000000
+  _sensitive: {hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore}
+  _serial: 37B8E3C0
+  _unitId: 37B8E3C0
+  _wpid: B369
+  backlight: 1
+  backlight_duration_hands_in: 30
+  backlight_duration_hands_out: 30
+  backlight_duration_powered: 300
+  backlight_level: 0
+  change-host: null
+  disable-keyboard-keys: {1: false, 8: false, 16: false}
+  divert-keys: {226: 0, 227: 0, 229: 0, 231: 0, 232: 0, 233: 0, 259: 0, 264: 0, 266: 0, 279: 0, 284: 0}
+  fn-swap: true
+  multiplatform: 1
+- _NAME: Wireless Mouse M275/M280
+  _modelId: '405700000000'
+  _sensitive: {hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore}
+  _serial: 0BBAAF37
+  _unitId: 0BBAAF37
+  _wpid: '4057'
+  divert-keys: {80: 0, 81: 0, 82: 1}
+  lowres-scroll-mode: true
+  pointer_speed: 256
+  reprogrammable-keys: {80: 80, 81: 81, 82: 82}
+- _NAME: Performance Mouse MX
+  _sensitive: {hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore}
+  _serial: 77490F5A
+  _wpid: 101A
+  dpi-old: 137
+  side-scroll: true
+  smooth-scroll: true
+- _NAME: MX Master 4
+  _absent: [hi-res-scroll, lowres-scroll-mode, onboard_profiles, report_rate, report_rate_extended, pointer_speed, dpi_extended, speed-change, backlight,
+    backlight_level, backlight_duration_hands_out, backlight_duration_hands_in, backlight_duration_powered, backlight-timed, led_control, led_zone_, rgb_control,
+    rgb_zone_, brightness_control, per-key-lighting, fn-swap, persistent-remappable-keys, disable-keyboard-keys, crown-smooth, divert-crown, divert-gkeys,
+    m-key-leds, mr-key-led, multiplatform, gesture2-gestures, gesture2-divert, gesture2-params, sidetone, equalizer, adc_power_management, haptic-play]
+  _battery: 4100
+  _modelId: B04200000000
+  _sensitive: {divert-keys: false, dpi: false, hires-scroll-mode: ignore, hires-smooth-invert: ignore, hires-smooth-resolution: ignore, reprogrammable-keys: false,
+    thumb-scroll-mode: false}
+  _serial: 933A7E57
+  _unitId: 933A7E57
+  _wpid: B042
+  change-host: null
+  divert-keys: {82: 0, 83: 1, 86: 1, 195: 1, 196: 1, 416: 1}
+  dpi: 1000
+  force-sensing: {0: 4378}
+  haptic-level: 60
+  hires-scroll-mode: false
+  hires-smooth-invert: false
+  hires-smooth-resolution: true
+  reprogrammable-keys: {82: 82, 83: 83, 86: 86, 195: 195, 196: 196, 416: 416}
+  scroll-ratchet: 2
+  scroll-ratchet-torque: 75
+  smart-shift: 10
+  thumb-scroll-invert: false
+  thumb-scroll-mode: true
