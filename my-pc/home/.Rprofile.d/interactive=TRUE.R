@@ -2,6 +2,7 @@ library(magrittr)
 
 
 .env <- new.env()
+
 .env$all_equal  <- function (x) all(x %in% x[1])
 
 .env$not_na     <- function (x) not(is.na(x))

@@ -14,8 +14,9 @@ Habiéndola ya instalado se realizan los siguientes pasos:
 
 ```shell
 $ pyenv install 3.12.2
-$ pyenv virtualenv 3.12.2 proj312
-$ pyenv local proj312
+$ pyenv local 3.12.2
 $ pip install ... 
 ```
+
+Y de aquí utilizar poetry para generar el resto.  
 

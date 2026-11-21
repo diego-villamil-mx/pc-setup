@@ -162,61 +162,7 @@
                   "actions": [
                     {
                       "type": "open-uri",
-                      "uri": "https://github.com/kando-menu/kando"
-                    },
-                    {
-                      "type": "close-menu"
-                    }
-                  ]
-                }
-              },
-              {
-                "name": "Kando on Ko-fi",
-                "icon": "kofi",
-                "iconTheme": "simple-icons",
-                "type": "button",
-                "selectWorkflow": {
-                  "quickSelectKey": "K",
-                  "actions": [
-                    {
-                      "type": "open-uri",
-                      "uri": "https://ko-fi.com/schneegans"
-                    },
-                    {
-                      "type": "close-menu"
-                    }
-                  ]
-                }
-              },
-              {
-                "name": "Kando on YouTube",
-                "icon": "youtube",
-                "iconTheme": "simple-icons",
-                "type": "button",
-                "selectWorkflow": {
-                  "quickSelectKey": "Y",
-                  "actions": [
-                    {
-                      "type": "open-uri",
-                      "uri": "https://www.youtube.com/@simonschneegans"
-                    },
-                    {
-                      "type": "close-menu"
-                    }
-                  ]
-                }
-              },
-              {
-                "name": "Kando on Discord",
-                "icon": "discord",
-                "iconTheme": "simple-icons",
-                "type": "button",
-                "selectWorkflow": {
-                  "quickSelectKey": "D",
-                  "actions": [
-                    {
-                      "type": "open-uri",
-                      "uri": "https://discord.gg/hZwbVSDkhy"
+                      "uri": "https://github.com/diego-villamil-mx"
                     },
                     {
                       "type": "close-menu"
@@ -231,6 +177,7 @@
             "icon": "arrow_forward",
             "iconTheme": "material-symbols-rounded",
             "type": "button",
+            "angle": 90,
             "selectWorkflow": {
               "quickSelectKey": "N",
               "actions": [
@@ -244,8 +191,7 @@
                   "type": "close-menu"
                 }
               ]
-            },
-            "angle": 90
+            }
           },
           {
             "name": "Clipboard",
@@ -696,7 +642,7 @@
         ]
       },
       "shortcut": "Control+Space",
-      "shortcutID": "",
+      "shortcutID": "dx-menu",
       "useFixedPosition": false,
       "fixedMenuPosition": {
         "x": 0.5,
