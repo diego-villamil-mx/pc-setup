@@ -1,0 +1,16 @@
+;; ~/.config/kanata/kanata.kbd
+(defcfg
+  process-unmapped-keys yes   ;; keys not listed below behave normally
+)
+
+(defsrc
+  caps
+)
+
+(defalias
+  escctl (tap-hold 200 200 esc lctl)
+)
+
+(deflayer base
+  @escctl
+)
