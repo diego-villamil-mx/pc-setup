@@ -49,14 +49,14 @@
   "files.watcherExclude": {"**/.venv/**": true},
   "makefile.configureOnOpen": true,
   "terminal.integrated.stickyScroll.enabled": false,
-  "window.autoDetectColorScheme": true,
-  "workbench.preferredDarkColorTheme": "Breeze Dark",
-  "workbench.preferredHighContrastLightColorTheme": "Default Light+",
+  "security.workspace.trust.banner": "never",
+  "security.workspace.trust.emptyWindow": false,
   "terminal.integrated.fontFamily": "MesloLGS NF",
   "update.mode": "manual",
   "vim.useSystemClipboard": true,
-  "workbench.colorTheme": "Default Light+",
+  "window.autoDetectColorScheme": true,
   "workbench.editor.empty.hint": "hidden",
+  "workbench.preferredHighContrastLightColorTheme": "Light+",
   "workbench.sideBar.location": "right",
   "github.copilot.renameSuggestions.triggerAutomatically": false,
   "github.copilot.chat.agent.autoFix": false,
@@ -102,4 +102,5 @@
   "[markdown]": {
     "editor.tabSize": 2
   },
+  "workbench.preferredDarkColorTheme": "Breeze Dark",
 }

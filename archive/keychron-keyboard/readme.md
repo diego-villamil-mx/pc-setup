@@ -1,4 +1,4 @@
-t# Tablero Keychron
+# Tablero Keychron
 
 El tablero Keychron viene con _bluetooth_ y con cable USB.  Tambień tiene opción de usarse
 con la configuración de Windows o Mac.  

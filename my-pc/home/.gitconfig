@@ -1,6 +1,6 @@
 [user]
     name = Diego Villamil
-    email = diego.v@bineo.com
+    email = diego_villamil@outlook.com
 [filter "lfs"]
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
@@ -14,8 +14,6 @@
 	helper = manager
 [core]
 	editor = vim
-[url "devops:v3/bineo2/"]
-	insteadOf = devops:
 [pull]
 	rebase = true
 [fetch]

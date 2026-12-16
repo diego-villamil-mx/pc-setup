@@ -171,6 +171,4 @@ xkb_symbols "colemak" {
     key <AB08>	{[      comma,    semicolon,         hyphen,     multiply ]};
     key <AB09>	{[     period,        colon,          U0323,     division ]};
     key <AB10>	{[      minus,   underscore                               ]};
-
-    include "level3(ralt_switch)"
 };
