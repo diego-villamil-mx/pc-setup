@@ -35,16 +35,16 @@
             },
             "children": [
               {
-                "name": "Web Browser",
-                "icon": "globe",
-                "iconTheme": "material-symbols-rounded",
+                "name": "Firefox",
+                "icon": "firefox",
+                "iconTheme": "system",
                 "type": "button",
                 "selectWorkflow": {
                   "quickSelectKey": "W",
                   "actions": [
                     {
                       "type": "execute-command",
-                      "command": "x-www-browser",
+                      "command": "firefox",
                       "detached": true,
                       "isolated": false
                     },
@@ -84,7 +84,7 @@
                   "actions": [
                     {
                       "type": "execute-command",
-                      "command": "xdg-open ~",
+                      "command": "xdg-open ~/Code/Repos/my-repos",
                       "detached": true,
                       "isolated": false
                     },
@@ -104,7 +104,7 @@
                   "actions": [
                     {
                       "type": "execute-command",
-                      "command": "x-terminal-emulator",
+                      "command": "konsole",
                       "detached": true,
                       "isolated": false
                     },
@@ -114,7 +114,8 @@
                   ]
                 }
               }
-            ]
+            ],
+            "angle": 0
           },
           {
             "name": "Web Links",
@@ -170,20 +171,20 @@
                   ]
                 }
               }
-            ]
+            ],
+            "angle": 45
           },
           {
             "name": "Next Workspace",
             "icon": "arrow_forward",
             "iconTheme": "material-symbols-rounded",
             "type": "button",
-            "angle": 90,
             "selectWorkflow": {
               "quickSelectKey": "N",
               "actions": [
                 {
                   "type": "execute-command",
-                  "command": "qdbus6 org.kde.kglobalaccel /component/kwin invokeShortcut \"Switch One Desktop to the Right\"",
+                  "command": "kshortcut kwin \"Switch One Desktop to the Right\"",
                   "detached": true,
                   "isolated": false
                 },
@@ -191,7 +192,8 @@
                   "type": "close-menu"
                 }
               ]
-            }
+            },
+            "angle": 90
           },
           {
             "name": "Clipboard",
@@ -227,7 +229,8 @@
                       "hotkey": "ControlLeft+KeyX"
                     }
                   ]
-                }
+                },
+                "angle": 225
               },
               {
                 "name": "Paste",
@@ -264,9 +267,11 @@
                       "hotkey": "ControlLeft+KeyC"
                     }
                   ]
-                }
+                },
+                "angle": 135
               }
-            ]
+            ],
+            "angle": 135
           },
           {
             "name": "Audio",
@@ -360,7 +365,8 @@
                   ]
                 }
               }
-            ]
+            ],
+            "angle": 180
           },
           {
             "name": "Windows",
@@ -457,7 +463,8 @@
                   ]
                 }
               }
-            ]
+            ],
+            "angle": 225
           },
           {
             "name": "Previous Workspace",
@@ -469,7 +476,7 @@
               "actions": [
                 {
                   "type": "execute-command",
-                  "command": "qdbus6 org.kde.kglobalaccel /component/kwin invokeShortcut \"Switch One Desktop to the Left\"",
+                  "command": "kshortcut kwin \"Switch One Desktop to the Left\"",
                   "detached": true,
                   "isolated": false
                 },
@@ -477,7 +484,8 @@
                   "type": "close-menu"
                 }
               ]
-            }
+            },
+            "angle": 270
           },
           {
             "name": "Bookmarks",

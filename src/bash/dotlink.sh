@@ -15,13 +15,13 @@ rhome=$(realpath "$here/../../my-pc/home")
 usage() {
     echo "usage: dotlink link [-f] <path>..."
     echo "       dotlink adopt <path>..."
-    echo "       dotlink adopt [--discard] <path>..."
+    echo "       dotlink release [--discard] <path>..."
 }
 
 # to_rel <path>: turn a path in the repo's home or in $HOME into a path relative to home
 to_rel() {
     local abs
-    abs=$(realpath -s -m "$1")
+    abs=$(realpath --no-symlinks --canonicalize-missing "$1")
 
     if [[ $abs == "$rhome"/* ]]; then
         echo "${abs#"$rhome"/}"
@@ -41,7 +41,7 @@ files_under() {
     local rel=$2
     if [[ -d $root/$rel ]]; then 
         cd "$root"
-        find "$rel" -type f -o -type l
+        find "$rel" -type f -or -type l
         cd - > /dev/null
     else 
         echo "$rel"

@@ -207,32 +207,32 @@ view_zoom_out=Meta+-,Meta+-,Zoom Out
 [kwin][$InverseAction]
 Cycle Overview Opposite=Cycle Overview
 Decrease Opacity=Increase Opacity
+MoveZoomDown=MoveZoomUp
 MoveZoomLeft=MoveZoomRight
-MoveZoomUp=MoveZoomDown
-Switch One Desktop Down=Switch One Desktop Up
+Switch One Desktop Up=Switch One Desktop Down
 Switch One Desktop to the Right=Switch One Desktop to the Left
 Switch Window Left=Switch Window Right
 Switch Window Up=Switch Window Down
-Switch to Previous Desktop=Switch to Next Desktop
+Switch to Next Desktop=Switch to Previous Desktop
 Switch to Previous Screen=Switch to Next Screen
 Switch to Screen Below=Switch to Screen Above
-Switch to Screen to the Right=Switch to Screen to the Left
+Switch to Screen to the Left=Switch to Screen to the Right
 Walk Through Windows=Walk Through Windows (Reverse)
-Walk Through Windows Alternative (Reverse)=Walk Through Windows Alternative
-Walk Through Windows of Current Application=Walk Through Windows of Current Application (Reverse)
-Walk Through Windows of Current Application Alternative=Walk Through Windows of Current Application Alternative (Reverse)
+Walk Through Windows Alternative=Walk Through Windows Alternative (Reverse)
+Walk Through Windows of Current Application (Reverse)=Walk Through Windows of Current Application
+Walk Through Windows of Current Application Alternative (Reverse)=Walk Through Windows of Current Application Alternative
 Window Grow Horizontal=Window Shrink Horizontal
-Window Lower=Window Raise
+Window Grow Vertical=Window Shrink Vertical
 Window One Desktop Down=Window One Desktop Up
 Window One Desktop to the Right=Window One Desktop to the Left
-Window One Screen Down=Window One Screen Up
-Window One Screen to the Left=Window One Screen to the Right
+Window One Screen Up=Window One Screen Down
+Window One Screen to the Right=Window One Screen to the Left
 Window Pack Right=Window Pack Left
 Window Pack Up=Window Pack Down
-Window Shrink Vertical=Window Grow Vertical
-Window to Next Desktop=Window to Previous Desktop
-Window to Next Screen=Window to Previous Screen
-view_zoom_in=view_zoom_out
+Window Raise=Window Lower
+Window to Previous Desktop=Window to Next Desktop
+Window to Previous Screen=Window to Next Screen
+view_zoom_out=view_zoom_in
 
 [mediacontrol]
 _k_friendly_name=Media Controller
@@ -289,7 +289,8 @@ activate task manager entry 9=Meta+9,Meta+9,Activate Task Manager Entry 9
 activate widget 245=none,none,Activate Application Launcher Widget
 activate widget 3=none,none,Activate Application Launcher Widget
 activate widget 30=none,none,Activate Digital Clock Widget
-activate widget 391=Meta+Ctrl+F4,none,Activate Application Dashboard Widget
+activate widget 34=Meta+Ctrl+F4,none,Activate Application Dashboard Widget
+activate widget 391=none,none,Activate Application Dashboard Widget
 clear history=none,none,Clear Notification History
 clear-history=none,none,Clear Clipboard History
 clipboard_action=Meta+Ctrl+X,none,Toggle Automatic Popping Up of Action Menu
@@ -309,9 +310,6 @@ show-on-mouse-pos=Meta+V,Meta+V,Show Clipboard Items at Mouse Position
 switch to next activity=none,none,Switch to Next Activity
 switch to previous activity=none,none,Switch to Previous Activity
 toggle do not disturb=none,none,Toggle do not disturb
-
-[services][com.bitwarden.desktop.desktop]
-_launch=Ctrl+Alt+Tab
 
 [services][net.local.rofimoji.desktop]
 _launch=Ctrl+Alt+Space

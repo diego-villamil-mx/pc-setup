@@ -2,11 +2,10 @@
 ---
 - Rule:
   - Key: [Mission Control/Task View, pressed]
-  - Execute: [qdbus6, org.kde.kglobalaccel, /component/kwin, invokeShortcut, Overview]
+  - Execute: [kshortcut, kwin, Overview]
 - Rule:
   - Key: [Multiplatform App Switch 2, pressed]
-  - Execute: [qdbus6, org.kde.kglobalaccel, /component/plasmashell, invokeShortcut,
-      activate widget 391]
+  - Execute: app-dashboard
 ...
 ---
 - Rule:
@@ -19,7 +18,7 @@
 ---
 - Rule:
   - Key: [Back Button, pressed]
-  - Execute: [qdbus6, org.kde.kglobalaccel, /component/kmix, invokeShortcut, mic_mute]
+  - Execute: [kshortcut, kmix, mic_mute]
 - Rule:
   - Key: [Forward Button, pressed]
   - Execute: /home/diego/.local/bin/solaar-camera
@@ -30,8 +29,8 @@
 ---
 - Rule:
   - Test: [thumb_wheel_up, 30]
-  - Execute: [qdbus6, org.kde.kglobalaccel, /component/kmix, invokeShortcut, increase_volume]
+  - Execute: [kshortcut, kmix, increase_volume]
 - Rule:
   - Test: [thumb_wheel_down, 30]
-  - Execute: [qdbus6, org.kde.kglobalaccel, /component/kmix, invokeShortcut, decrease_volume]
+  - Execute: [kshortcut, kmix, decrease_volume]
 ...
