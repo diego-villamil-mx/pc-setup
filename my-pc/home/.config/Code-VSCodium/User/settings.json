@@ -46,6 +46,7 @@
     "*.ci": "dockerfile",
     "*.html.j2": "jinja-html",
     "*.html.dj": "django-html" },
+  "files.exclude": { "**/__pycache__": true },
   "files.watcherExclude": {"**/.venv/**": true},
   "makefile.configureOnOpen": true,
   "terminal.integrated.stickyScroll.enabled": false,
@@ -56,6 +57,9 @@
   "vim.useSystemClipboard": true,
   "window.autoDetectColorScheme": true,
   "workbench.editor.empty.hint": "hidden",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.useModal": "off",
+  "workbench.preferredDarkColorTheme": "Breeze Dark",
   "workbench.preferredHighContrastLightColorTheme": "Light+",
   "workbench.sideBar.location": "right",
   "github.copilot.renameSuggestions.triggerAutomatically": false,
@@ -82,15 +86,18 @@
   "[javascript]": {"editor.defaultFormatter": "esbenp.prettier-vscode"},
   "[jinja-html]": { 
     "editor.defaultFormatter": "monosans.djlint", 
-    "editor.tabSize": 2, 
+    "editor.detectIndentation": false,
     "editor.insertSpaces": true, 
-    "editor.detectIndentation": false },
+    "editor.quickSuggestions": { "other": true, "strings": true },
+    "editor.snippetSuggestions": "top",
+    "editor.tabSize": 2 },
   "[json]": {
     "editor.inlineSuggest.enabled": false,
     "editor.suggestOnTriggerCharacters": false,
     "editor.suggest.selectionMode": "never",
     "editor.quickSuggestions": { "other": false } },
   "[jsonc]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[markdown]": { "editor.tabSize": 2 },
   "[python]": {
     "editor.inlineSuggest.enabled": false,
     "editor.suggestOnTriggerCharacters": false,
@@ -99,8 +106,5 @@
   "[yaml]": {
     "editor.inlineSuggest.enabled": false
   },
-  "[markdown]": {
-    "editor.tabSize": 2
-  },
-  "workbench.preferredDarkColorTheme": "Breeze Dark",
+  "workbench.preferredLightColorTheme": "Light Modern",
 }

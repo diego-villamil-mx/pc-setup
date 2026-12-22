@@ -20,7 +20,7 @@
         "command": "-workbench.action.toggleAuxiliaryBar"
     },
     {
-        "key": "ctrl+alt+b",
+        "key": "ctrl+shift+b",
         "command": "workbench.action.toggleSidebarVisibility"
     },
     {

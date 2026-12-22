@@ -1,0 +1,3 @@
+
+# Direnv
+eval "$(direnv hook bash)"
