@@ -1,0 +1,1 @@
+../functions_packages/fish_prompt.fish
